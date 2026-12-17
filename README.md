@@ -3,7 +3,8 @@
 > 1GB RAM 클라우드 VM 한 대에 **Claude Code(헤드리스)** 를 올리고, **Slack을 유일한 UI**로 삼아
 > 대화형 에이전트 · 업계 뉴스 브리프 · 생활 비서 · 서버 헬스체크를 운영하는 개인 자동화 인프라입니다.
 
-<!-- 아키텍처 이미지 준비되면 주석 해제: ![architecture](docs/architecture.png) -->
+<!-- 아키텍처 이미지 준비되어 업로드함 -->
+<img width="1344" height="756" alt="architecture" src="https://github.com/user-attachments/assets/922b0761-87e6-45fe-a97e-d26b494883d1" />
 
 ## 구성
 
